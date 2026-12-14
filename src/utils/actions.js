@@ -26,6 +26,9 @@ export const model = {
         "Invalid method type。 \n method 应为：info' | 'success' | 'error' | 'warning' | 'confirm'"
       );
     }
+    if (cancelText && method !== "confirm") {
+      console.warn("cancelText属性只对 Modal.confirm生效");
+    }
     return new Promise((resolve) => {
       Modal[method]({
         title,

@@ -17,3 +17,10 @@ npm install
 # Open the Electron container after successfully starting the service http://localhost:3000
 npm run dev
 ```
+
+## 技术栈
+
+1. Electron 23.0.0
+2. React
+3. antd 5.2.1
+4. [electron-store 数据持久化](https://github.com/sindresorhus/electron-store)
